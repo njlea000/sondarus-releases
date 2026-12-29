@@ -1,28 +1,30 @@
 {
- "version": "0.6.0",
+ "version": "0.7.0",
  "notes": [
-  "A new title screen and new menus, in the shipyard",
-  "The end of a match shows how every Combatant came out of it"
+  "A new map creator: walls and floors in any color, containers, and objectives of any shape",
+  "Your maps save themselves, with earlier versions, a bin and a second copy in Documents",
+  "Try a map right away, or send it to a friend as a code",
+  "Crash reports, so problems can be found and fixed"
  ],
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/20c6b188ac81ab6a625bc0150f09ed9e11f8b968/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/f450627d711365b92cf7bdc03497e97a69667482/game/",
  "windows": [
   {
    "is": "game",
    "file": "Sondarus.exe",
-   "size": 104419328,
-   "sha256": "5ffa902d10c20b2654f6a24e5ad5e4d7234fee146c9c16d296e8c69b4a310aeb"
+   "size": 98444288,
+   "sha256": "7da417d7e74bc689744b4e75b9e6aded2a010cf95769ad5e67e048a36a38a5ae"
   },
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 30480680,
-   "sha256": "3263298a941cfe8413808d997fec963a17a70b5762aa8acaf879d23b78f95cc6"
+   "size": 34148028,
+   "sha256": "eaf9ca0b3121fa5884e3d8dbdcd3a9fc9f0107f3af04cbbcec77edac2de9f56f"
   },
   {
    "is": "beside",
-   "file": "libwebrtc_native.windows.template_release.x86_64.dll",
-   "size": 4037632,
-   "sha256": "7af590958889c5e74c872509558296d98a9dc4ce750f5727cad4793297636d1d"
+   "file": "libwebrtc_native.windows.template_debug.x86_64.dll",
+   "size": 4003328,
+   "sha256": "286373460805c5d0bd65ddbe2df4313a4b2d4b2113944b2d3d2e770a65d9a128"
   }
  ]
 }
