@@ -1,0 +1,27 @@
+{
+ "version": "0.5.5",
+ "notes": [
+  "The game updates itself from now on"
+ ],
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/820c13132f4a208774d20a5bcb598e6d74109702/game/",
+ "windows": [
+  {
+   "is": "game",
+   "file": "Sondarus.exe",
+   "size": 104419328,
+   "sha256": "5ffa902d10c20b2654f6a24e5ad5e4d7234fee146c9c16d296e8c69b4a310aeb"
+  },
+  {
+   "is": "pack",
+   "file": "Sondarus.pck",
+   "size": 29829968,
+   "sha256": "2ac1cb78455605e94d2ca2786c2003cb33a85ba8a9adb41e431982801373132c"
+  },
+  {
+   "is": "beside",
+   "file": "libwebrtc_native.windows.template_release.x86_64.dll",
+   "size": 4037632,
+   "sha256": "7af590958889c5e74c872509558296d98a9dc4ce750f5727cad4793297636d1d"
+  }
+ ]
+}
