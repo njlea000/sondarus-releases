@@ -1,9 +1,10 @@
 {
- "version": "0.5.5",
+ "version": "0.6.0",
  "notes": [
-  "The game updates itself from now on"
+  "A new title screen and new menus, in the shipyard",
+  "The end of a match shows how every Combatant came out of it"
  ],
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/820c13132f4a208774d20a5bcb598e6d74109702/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/20c6b188ac81ab6a625bc0150f09ed9e11f8b968/game/",
  "windows": [
   {
    "is": "game",
@@ -14,8 +15,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 29829968,
-   "sha256": "2ac1cb78455605e94d2ca2786c2003cb33a85ba8a9adb41e431982801373132c"
+   "size": 30480680,
+   "sha256": "3263298a941cfe8413808d997fec963a17a70b5762aa8acaf879d23b78f95cc6"
   },
   {
    "is": "beside",
