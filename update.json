@@ -1,12 +1,11 @@
 {
- "version": "0.7.0",
+ "version": "0.8.0",
  "notes": [
-  "A new map creator: walls and floors in any color, containers, and objectives of any shape",
-  "Your maps save themselves, with earlier versions, a bin and a second copy in Documents",
-  "Try a map right away, or send it to a friend as a code",
-  "Crash reports, so problems can be found and fixed"
+  "Quiet sound effects: shots for each kind of weapon, hits, steps, cards and turns",
+  "Wind, water and rain in the background",
+  "Volume for both in Settings"
  ],
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/f450627d711365b92cf7bdc03497e97a69667482/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/ed0a5f9ffeabcef7510f873da300b792cb830351/game/",
  "windows": [
   {
    "is": "game",
@@ -17,8 +16,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 34148028,
-   "sha256": "eaf9ca0b3121fa5884e3d8dbdcd3a9fc9f0107f3af04cbbcec77edac2de9f56f"
+   "size": 35914872,
+   "sha256": "37d93f6b7f10855eef34028fecee2c16501ef6e63a338b561bb5b70fe100ed90"
   },
   {
    "is": "beside",
