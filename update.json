@@ -1,10 +1,17 @@
 {
- "version": "0.8.2",
+ "version": "0.9.0",
  "notes": [
-  "Online play works again: the service that finds the other player had changed",
-  "STRONGHOLD's Fortify: only Corrosion Counters added after it lower the 20 Defense"
+  "New name: Tearmus. New: a tutorial, 2 vs 2, helper pop-ups, and a card collection with booster packs",
+  "Draw your own path when moving, loot with a button, and answer attacks with Stratagems, also those from Hold",
+  "Before a game: points for Eliminations, and Point Phases on odd Rounds",
+  "Ground Phase: no Attack or Interact Step, not even as a Cost",
+  "Attachments work without Equipping them, and a MEDKIT can heal an adjacent Teammate",
+  "A Stratagem can be played when a Combatant is about to be Eliminated or to Persist",
+  "A card you stop before it did anything comes back, with its Steps and Intel",
+  "Clear marks for Holding, counters on the cards, a short log, and a note when you wait for the other player",
+  "Buttons that are off say why when you click them"
  ],
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/a6bd0f6a82742a3f3a87f65f29baf51e914b80dc/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/c1af51cb062c973fb8912d490bff98804bf677c3/game/",
  "windows": [
   {
    "is": "game",
@@ -15,8 +22,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 35916168,
-   "sha256": "a2341d5b05bbee784d01dc279742450815938c7ec7e87990aa84475390458e32"
+   "size": 35984848,
+   "sha256": "9d9318b65190d0537f425ef65d93f3d8b56d6aae1052ffdab9ccfdd829cbc6f2"
   },
   {
    "is": "beside",
