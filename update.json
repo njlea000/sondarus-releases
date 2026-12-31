@@ -1,11 +1,10 @@
 {
- "version": "0.8.0",
+ "version": "0.8.2",
  "notes": [
-  "Quiet sound effects: shots for each kind of weapon, hits, steps, cards and turns",
-  "Wind, water and rain in the background",
-  "Volume for both in Settings"
+  "Online play works again: the service that finds the other player had changed",
+  "STRONGHOLD's Fortify: only Corrosion Counters added after it lower the 20 Defense"
  ],
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/ed0a5f9ffeabcef7510f873da300b792cb830351/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/a6bd0f6a82742a3f3a87f65f29baf51e914b80dc/game/",
  "windows": [
   {
    "is": "game",
@@ -16,8 +15,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 35914872,
-   "sha256": "37d93f6b7f10855eef34028fecee2c16501ef6e63a338b561bb5b70fe100ed90"
+   "size": 35916168,
+   "sha256": "a2341d5b05bbee784d01dc279742450815938c7ec7e87990aa84475390458e32"
   },
   {
    "is": "beside",
