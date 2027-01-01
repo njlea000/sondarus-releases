@@ -1,17 +1,11 @@
 {
- "version": "0.10.0",
+ "version": "0.10.1",
  "notes": [
-  "A new main menu, with your front Combatant in the middle",
-  "Coins for every match you finish, more for a win, and challenges that pay extra",
-  "Everybody has every card now. Packs and scrap you still had became coins",
-  "A shop with booster packs, six card backs and three other places for the Causeway map",
-  "Packs hold Art Cards: versions of a card with a full picture. They play the same. 15 to find, and you start with three",
-  "Both players see each other's Art Cards and card backs",
-  "An opening from Antenyx Studios when the game starts. Any key or click hurries it along",
-  "This list of what every update brought"
+  "STINGER's Lash gives the Attack Step back when it was already used",
+  "The \"Last move\" box stays where it is while you click a path"
  ],
  "date": "2027-01-01",
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/8352743c526cb5409a7590dbc57c6676da2de52c/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/cf211edc5bd4a6ef791ec11b28eb5e24983d6aa6/game/",
  "windows": [
   {
    "is": "game",
@@ -22,8 +16,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 50823812,
-   "sha256": "72ada128e836af94e257f8467371bf98c165c148a05522f3f84d9fa9947a5ae3"
+   "size": 50824276,
+   "sha256": "e5e483a7f22344efc721d11cd838d1f1578a3e9d587ad54523f52d5adc271f5b"
   },
   {
    "is": "beside",
