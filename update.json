@@ -1,17 +1,11 @@
 {
- "version": "0.9.0",
+ "version": "0.9.1",
  "notes": [
-  "New name: Tearmus. New: a tutorial, 2 vs 2, helper pop-ups, and a card collection with booster packs",
-  "Draw your own path when moving, loot with a button, and answer attacks with Stratagems, also those from Hold",
-  "Before a game: points for Eliminations, and Point Phases on odd Rounds",
-  "Ground Phase: no Attack or Interact Step, not even as a Cost",
-  "Attachments work without Equipping them, and a MEDKIT can heal an adjacent Teammate",
-  "A Stratagem can be played when a Combatant is about to be Eliminated or to Persist",
-  "A card you stop before it did anything comes back, with its Steps and Intel",
-  "Clear marks for Holding, counters on the cards, a short log, and a note when you wait for the other player",
-  "Buttons that are off say why when you click them"
+  "New Gear: GAUZE, NANO-MITE SYRINGE and SERUM NODE, a Grenade that heals Teammates near it",
+  "MEDKIT heals up to 25 Health",
+  "MEDKIT, ADRENALINE ATOMIZER and INDUCE PANIC have their new card text"
  ],
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/c1af51cb062c973fb8912d490bff98804bf677c3/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/43cf5871d6b86b4b87586941528f771289a7cce9/game/",
  "windows": [
   {
    "is": "game",
@@ -22,8 +16,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 35984848,
-   "sha256": "9d9318b65190d0537f425ef65d93f3d8b56d6aae1052ffdab9ccfdd829cbc6f2"
+   "size": 36289480,
+   "sha256": "9a404d8bcac1b73db10607cf9b86505a0ccfc74816514f947cbd28b6c3927c7a"
   },
   {
    "is": "beside",
