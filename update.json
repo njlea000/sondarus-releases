@@ -1,11 +1,15 @@
 {
- "version": "0.10.1",
+ "version": "0.11.0",
  "notes": [
-  "STINGER's Lash gives the Attack Step back when it was already used",
-  "The \"Last move\" box stays where it is while you click a path"
+  "Sign in with Discord: your coins, cards, name, match history and saved teams are kept with your account, on any PC. What you have now comes along",
+  "Click your name for your profile: friends, recent players, matches and stats",
+  "Coins, challenges and the shop need an account. Everything else plays without one",
+  "Card styles have a rarity now, from Class foil to Black and gold, which is in 1 of 100 Style Boosters",
+  "An Info button on each booster shows the chance of every card",
+  "Tags next to your name, in your profile and in online matches"
  ],
- "date": "2027-01-01",
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/cf211edc5bd4a6ef791ec11b28eb5e24983d6aa6/game/",
+ "date": "2027-01-02",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/84692f30eba38ed8ec66a709cb7c5ca800fd3b7d/game/",
  "windows": [
   {
    "is": "game",
@@ -16,8 +20,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 50824276,
-   "sha256": "e5e483a7f22344efc721d11cd838d1f1578a3e9d587ad54523f52d5adc271f5b"
+   "size": 64221592,
+   "sha256": "040049f4bd811c45bbd6e328f0e570784a5110ffb8d709dd83a21d4087e02756"
   },
   {
    "is": "beside",
