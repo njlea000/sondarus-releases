@@ -1,15 +1,13 @@
 {
- "version": "0.11.0",
+ "version": "0.11.1",
  "notes": [
-  "Sign in with Discord: your coins, cards, name, match history and saved teams are kept with your account, on any PC. What you have now comes along",
-  "Click your name for your profile: friends, recent players, matches and stats",
-  "Coins, challenges and the shop need an account. Everything else plays without one",
-  "Card styles have a rarity now, from Class foil to Black and gold, which is in 1 of 100 Style Boosters",
-  "An Info button on each booster shows the chance of every card",
-  "Tags next to your name, in your profile and in online matches"
+  "You pick your name right after signing in for the first time, and it's yours for good",
+  "Everyone who makes an account during the alpha gets the Alpha tag",
+  "The game updates itself when it starts, before anything else. Without internet you can still play",
+  "The first screen shows how many players are online"
  ],
  "date": "2027-01-02",
- "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/84692f30eba38ed8ec66a709cb7c5ca800fd3b7d/game/",
+ "from": "https://raw.githubusercontent.com/njlea000/sondarus-releases/662e29a8a8614212a7f7722c1e5d5b00e9bffcd6/game/",
  "windows": [
   {
    "is": "game",
@@ -20,8 +18,8 @@
   {
    "is": "pack",
    "file": "Sondarus.pck",
-   "size": 64221592,
-   "sha256": "040049f4bd811c45bbd6e328f0e570784a5110ffb8d709dd83a21d4087e02756"
+   "size": 64231400,
+   "sha256": "c425c3d5c3b3ce17f714772cf173ea197cb236768604858211c98afc4b8175cc"
   },
   {
    "is": "beside",
